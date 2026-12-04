@@ -190,7 +190,7 @@ Requirements: Python 3.9 or newer (tested on Python 3.9 with the package version
 
 ```bash
 # 1. Get the code and data
-git clone https://github.com/USERNAME/data-science-project.git
+git clone https://github.com/2HoH2/data-science-project.git
 cd data-science-project
 
 # 2. Install dependencies (a virtual environment is recommended)
